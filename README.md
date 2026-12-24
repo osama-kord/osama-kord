@@ -51,4 +51,4 @@ Lost and found platform that uses AI to match reports. ITI graduation project by
 ## Also
 
 - I teach data structures, algorithms and computer architecture in Java to university students.
-- My .NET projects are on [osama-gamal266](https://github.com/osama-gamal266), including a [food market store](https://github.com/osama-gamal266/Food-Market-E-Commerce-Website) and a [library system](https://github.com/osama-gamal266/LibraryManagementSystem).
+- My .NET projects are on [osama-gamal266](https://github.com/osama-gamal266), including a [food market store](https://github.com/osama-gamal266/Food-Market-E-Commerce-Website).
