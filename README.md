@@ -10,12 +10,12 @@ Computer and Control Systems engineer, trained in .NET and Angular at ITI and DE
 
 Internal systems for a UK apprenticeship training provider, built with Django and React. The code is not public.
 
-**Communication Centre and Training Plan.** I built the whole platform: staff news, policies, events and dashboards in one place. Its main part is the Training Plan, which puts every programme, cohort and session on one timeline. It solved many problems for the team and is one of the features they are happiest with.
+**Communication Centre and Training Plan.** I built the whole platform: staff news, policies, events and dashboards in one place. Its main part is the Training Plan, an interactive timeline where programmes hold cohorts, cohorts hold groups, and each group takes its modules. It solved many problems for the team and is one of the features they are happiest with.
 
-- Moves sessions that fall on a holiday to new dates
+- Every cohort follows its own holidays
+- When a module clashes with a holiday, its end date extends and the modules after it shift by the same time, automatically
 - Warns when a tutor is booked twice
 - Drag to reschedule, with lock, undo and version-conflict protection
-- Merge view that compares the plan with the LMS
 
 **Curriculum Studio, the core of the LMS.** I built the whole studio inside the wider LMS. It defines what is taught, and its data feeds learner progress and coverage.
 
