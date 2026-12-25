@@ -8,11 +8,23 @@ Computer and Control Systems engineer, trained in .NET and Angular at ITI and DE
 
 ## At Kent Business College
 
-Internal systems, built with Django and React, so the code is not public.
+Internal systems for a UK apprenticeship training provider, built with Django and React. The code is not public.
 
-- **Communication Center and Training Plan:** I built the Communication Center with the Training Plan inside it. The Training Plan solved many of the team's problems and is one of the features they are happiest with.
-- **LMS curriculum:** I built the curriculum module, the core of the learning management system.
-- **Coaching sessions:** I helped build this feature, then handed it to a colleague who kept developing it.
+**Communication Centre and Training Plan.** I built the whole platform: staff news, policies, events and dashboards in one place. Its main part is the Training Plan, which puts every programme, cohort and session on one timeline. It solved many problems for the team and is one of the features they are happiest with.
+
+- Moves sessions that fall on a holiday to new dates
+- Warns when a tutor is booked twice
+- Drag to reschedule, with lock, undo and version-conflict protection
+- Merge view that compares the plan with the LMS
+
+**Curriculum Studio, the core of the LMS.** I built the whole studio inside the wider LMS. It defines what is taught, and its data feeds learner progress and coverage.
+
+- Module builder with ordered weeks and reusable components
+- Maps each activity to training hours and apprenticeship standards (KSBs)
+- Session calendar, Teams meetings and attendance
+- Quality view that links each gap to the record that fixes it, plus an audit trail
+
+**Coaching sessions.** I helped build this part, then handed it to a colleague who kept developing it.
 
 ## Selected work
 
