@@ -6,6 +6,14 @@ Computer and Control Systems engineer, trained in .NET and Angular at ITI and DE
 
 [LinkedIn](https://www.linkedin.com/in/osama-gamal266) · [Email](mailto:osamagamalmohammed@gmail.com) · [WhatsApp](https://wa.me/201015044986)
 
+## At Kent Business College
+
+Internal systems, built with Django and React, so the code is not public.
+
+- **Communication Center and Training Plan:** I built the Communication Center with the Training Plan inside it. The Training Plan solved many of the team's problems and is one of the features they are happiest with.
+- **LMS curriculum:** I built the curriculum module, the core of the learning management system.
+- **Coaching sessions:** I helped build this feature, then handed it to a colleague who kept developing it.
+
 ## Selected work
 
 <table>
